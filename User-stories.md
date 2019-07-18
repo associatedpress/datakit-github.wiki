@@ -25,3 +25,4 @@
   * A user should be able to write a brief ticket description during the creation process.
   * A user should be able to open the project scrum board in a browser tab from the command line.
   * A user should be able to choose whether to use a github ticket template if one exists in the repo.
+* As a user, I want to choose if a default set of issue labels will be created.
