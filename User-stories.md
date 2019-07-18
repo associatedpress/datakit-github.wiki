@@ -3,11 +3,10 @@
 * As a user, I want the ability to automate creation of a git repo and initial commit of project files.
 * As a user, I want the toolkit to automatically create a Github project.
 * As a user, I want the ability to set a brief project description for Github during project creation.
-* As a user, I want to be able to choose whether to make a new project private or public. 
+  * A user should be informed if a new project's name clashes with a preexisting project on Github.
+* As a user, I want to choose whether to make a new project private or public. 
   * A user should be able to set a default project visibility status.
   * A user should be able to change the project status after a project is created.
-* As a user, I want the toolkit to inform me if a new project's name clashes with a preexisting project on Github.
-* As a user, I want the ability to choose which 
 * As a user, I want the ability to add tags to a repo so that projects are easier to discover and organize on Github.
   * A user should be prompted during project creation for tags.
   * A user should have the ability to configure one or more default project tags to streamline the tagging process.
