@@ -10,7 +10,7 @@
 * As a user, I want the ability to add tags to a repo so that projects are easier to discover and organize on Github.
   * A user should be prompted during project creation for tags.
   * A user should have the ability to configure one or more default project tags to streamline the tagging process.
-  * A user should have the ability to add tags after initial project creation.
+  * A user should have the ability to add or delete tags after initial project creation.
 * As a user, I want to be able to choose the Github organization for a new project.
   * A user should be able to set a default organization to streamline project creation.
 * As a user, I want the ability to add collaborators to a project.
