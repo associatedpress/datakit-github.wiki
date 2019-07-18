@@ -17,7 +17,7 @@
   * A user should be able to assign individuals or a team to a project.
   * A user should be able to configure a default list of teammates so that they can add one or more.
   * A user should be able to add collaborators after project creation.
-* As a user, I want the system to choose to set up project management.
+* As a user, I want to choose whether to set up a project management scrum board.
   * A user should be able to choose if a scrumboard will be set up, with a default of *yes*.
   * A user should be able to choose if a project should be linked to a centralized project scrumboard on Github. This should be configurable with a default.
 * As a user, I should be able to create new Github issues from the command line.
