@@ -12,7 +12,8 @@ datakit-github is a plugin to help streamline integration of data projects with 
   * Reading user's available organizations
   * Assigning new project to an organization
   * Adding collaborators (individually or as a team)
-  * Setting up a scrum board
-  * Setting up a ticket template
+  * Setting up a scrum board  and generating swim lanes based on defaults stored in local configs.
+  * Issue templates
   * Assigning tags
   * Adding project description
+  * Generating issue labels with standardized color codes based on defaults stored locally.
