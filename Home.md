@@ -1,6 +1,6 @@
 ## Overview
 
-datakit-github is a light-weight plugin to help streamline integration of data projects with Github.
+datakit-github is a plugin to help streamline integration of data projects with Github.
 
 ## User stories
 
@@ -16,8 +16,24 @@ datakit-github is a light-weight plugin to help streamline integration of data p
   * A user should be prompted during project creation for tags.
   * A user should have the ability to configure one or more default project tags to streamline the tagging process.
   * A user should have the ability to add tags after initial project creation.
+* As a user, I want to be able to choose the Github organization for a new project.
+  * A user should be able to set a default organization to streamline project creation.
+* As a user, I want the system to choose to set up project management.
+  * A user should be able to choose if a scrumboard will be set up, with a default of *yes*.
+  * A user should be able to choose if a project should be linked to a centralized project scrumboard on Github. This should be configurable with a default.
+* As a user, I should be able to create new Github issues from the command line.
+  * A user should be able to choose labels to assign to the ticket during the creation process.
+  * A user should be able to write a brief ticket description during the creation process.
+  * A user should be able to open the project scrum board in a browser tab from the command line.
+  * A user should be able to choose whether to use a github ticket template if one exists in the repo.
 
-## Implementation notes and R&D
+## Implementation notes, R&D tasks
 
 * Need a higher level tool for local management of git repositories (either using a 3rd party library or a bespoke, light wrapper + subprocess). Needs to work cross-platform.
-* 
+* Need a mechanism (e.g. config) to allow a 
+* Github API support for
+  * Setting repo visibility
+  * Reading user's available organizations
+  * Assigning new project to an organization
+  * Setting up a scrum board
+  * Setting up a ticket template
